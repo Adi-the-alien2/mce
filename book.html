@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Trial — Mumbai Cricket Excellence</title>
+<meta name="description" content="Book a free 1 hr 30 min cricket trial at Mumbai Cricket Excellence, InSportz, Al Quoz, Dubai.">
+<link rel="icon" type="image/png" href="assets/mce-logo.png">
+<link rel="apple-touch-icon" href="assets/mce-logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Book a Trial — Mumbai Cricket Excellence">
+<meta property="og:description" content="Book a free 1 hr 30 min cricket trial at Mumbai Cricket Excellence, InSportz, Al Quoz, Dubai.">
+<meta property="og:image" content="assets/img/hero-bg.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mumbaicricketexcellence.ae/book.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html" aria-label="Mumbai Cricket Excellence home">
+      <img src="assets/mce-logo.png" alt="" width="44" height="44">
+      <span><span class="brand-name">Mumbai Cricket</span><span class="brand-sub">Excellence · Dubai</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="programs.html">Programs</a>
+      <a href="index.html#coaches">Coaches</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <a class="btn btn-gold btn-sm" href="book.html" aria-current="page">Book a Trial</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobile">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile" id="mobile" aria-label="Mobile">
+    <div class="mobile-in">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="programs.html">Programs</a>
+      <a href="index.html#coaches">Coaches</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="book.html">Book a Trial</a>
+    </div>
+  </nav>
+</header>
+<main id="main">
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Free trial</span>
+          <h2>Book a <em>trial.</em></h2>
+        </div>
+        <p>Free · 1 hr 30 mins · flexible session times. We'll confirm your slot by phone.</p>
+      </div>
+      <div class="booking-grid">
+        <form class="form-card reveal" id="bookForm" novalidate>
+          <div class="row-2">
+            <div class="field">
+              <label for="playerName">Player's full name <span class="req">*</span></label>
+              <input id="playerName" name="playerName" type="text" autocomplete="name" required minlength="2" maxlength="80">
+              <span class="err">Please enter the player's full name.</span>
+            </div>
+            <div class="field">
+              <label for="playerAge">Player's age <span class="req">*</span></label>
+              <input id="playerAge" name="playerAge" type="number" inputmode="numeric" min="5" max="18" required>
+              <span class="err">Enter an age between 5 and 18.</span>
+            </div>
+          </div>
+          <div class="row-2">
+            <div class="field">
+              <label for="guardianName">Parent / guardian's full name <span class="req">*</span></label>
+              <input id="guardianName" name="guardianName" type="text" autocomplete="name" required minlength="2" maxlength="80">
+              <span class="err">Please enter the parent or guardian's name.</span>
+            </div>
+            <div class="field">
+              <label for="phone">Parent / guardian's phone <span class="req">*</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="050 643 8727" required>
+              <span class="err">Enter a valid phone number (7–15 digits).</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="email">Email address <span class="req">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <span class="err">Enter a valid email address.</span>
+          </div>
+          <div class="row-2">
+            <div class="field">
+              <label for="program">Preferred program <span class="req">*</span></label>
+              <select id="program" name="program" required>
+                <option value="">Choose an age group</option>
+                <option value="u10">Under 10 — Junior</option>
+                <option value="u12">Under 12 — Development</option>
+                <option value="u16">Under 16 — Advanced</option>
+              </select>
+              <span class="err">Choose an age group.</span>
+            </div>
+            <div class="field">
+              <label for="trialDate">Preferred trial date <span class="req">*</span></label>
+              <input id="trialDate" name="trialDate" type="date" required>
+              <span class="err">Choose a date from today onwards.</span>
+            </div>
+          </div>
+          <div class="row-2">
+            <div class="field">
+              <label for="preferredTime">Preferred training time</label>
+              <input id="preferredTime" name="preferredTime" type="text" placeholder="e.g. weekday evening">
+            </div>
+            <div class="field">
+              <label for="notes">Additional information</label>
+              <input id="notes" name="notes" type="text" maxlength="400" placeholder="Anything we should know">
+            </div>
+          </div>
+          <div class="field" style="position:absolute;left:-9999px" aria-hidden="true">
+            <label for="website">Website</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-gold btn-lg" type="submit" id="bookSubmit">Request trial</button>
+            <span class="form-note">We only ask for what we need to arrange the trial. Details are stored privately and never shown publicly.</span>
+          </div>
+          <div class="form-status" id="bookStatus" role="status" aria-live="polite"></div>
+        </form>
+        <aside class="side-card reveal">
+          <span class="eyebrow">What happens next</span>
+          <h3>We'll call you to confirm.</h3>
+          <ul>
+            <li>Free trial, 1 hr 30 mins</li>
+            <li>Under 10, Under 12 or Under 16</li>
+            <li>InSportz, Al Quoz, Dubai</li>
+            <li>Session times are flexible</li>
+          </ul>
+          <a class="btn btn-outline btn-sm" href="tel:+971506438727">Or call 050 643 8727</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" aria-label="Mumbai Cricket Excellence home">
+          <img src="assets/mce-logo.png" alt="" width="44" height="44">
+          <span><span class="brand-name">Mumbai Cricket</span><span class="brand-sub">Excellence · Dubai</span></span>
+        </a>
+        <p>A professional cricket academy at InSportz, Al Quoz, Dubai. Coached by Ashad Khan and Maaz Khan.</p>
+      </div>
+      <div>
+        <h4>Academy</h4>
+        <ul>
+          <li><a href="programs.html#u10">Under 10</a></li>
+          <li><a href="programs.html#u12">Under 12</a></li>
+          <li><a href="programs.html#u16">Under 16</a></li>
+          <li><a href="book.html">Free trial</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More</h4>
+        <ul>
+          <li><a href="index.html#coaches">Coaches</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="tel:+971506438727">050 643 8727</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li>InSportz, Al Quoz<br>Dubai, UAE</li>
+          <li><a href="tel:+971506438727">050 643 8727</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="yr">2025</span> Mumbai Cricket Excellence. All rights reserved.</span>
+      <span>InSportz, Al Quoz, Dubai, UAE</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/booking.js" defer></script>
+</body>
+</html>

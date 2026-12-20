@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin — MCE bookings</title>
+<link rel="icon" type="image/png" href="assets/mce-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<style>
+  .admin-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+  .admin-bar h1{font-size:34px}
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:4px;background:var(--card)}
+  table{border-collapse:collapse;width:100%;font-size:13px;min-width:880px}
+  th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);font-weight:700;background:var(--bg-2);position:sticky;top:0}
+  tr:last-child td{border-bottom:0}
+  td .ref{font-family:var(--display);letter-spacing:.06em;color:var(--gold-2)}
+  td small{color:var(--ink-2);display:block;font-size:11.5px}
+  .st{font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:4px 8px;border-radius:3px;border:1px solid var(--line-2);background:rgba(168,181,195,.06);white-space:nowrap}
+  .st.new{border-color:rgba(213,173,75,.6);color:var(--gold-2)}
+  .st.contacted{border-color:rgba(120,170,220,.6);color:#B8D4EE}
+  .st.scheduled{border-color:rgba(38,115,77,.7);color:#A9DCBE}
+  .st.completed{border-color:rgba(168,181,195,.4);color:var(--ink-2)}
+  .st.cancelled{border-color:rgba(180,80,80,.6);color:#EFB4B4}
+  select{background:var(--bg-2);color:var(--ink);border:1px solid var(--line-2);border-radius:4px;padding:7px 8px;font:inherit;font-size:12px}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .filters button{background:var(--bg-2);border:1px solid var(--line-2);color:var(--ink-2);padding:8px 14px;border-radius:4px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+  .filters button.on{border-color:var(--gold);color:var(--gold-2)}
+  .login{max-width:420px}
+  .empty{padding:40px 20px;text-align:center;color:var(--ink-2);font-size:13.5px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px}
+  .stats div{border:1px solid var(--line);border-radius:4px;padding:14px;background:var(--card)}
+  .stats b{display:block;font-family:var(--display);font-size:26px;line-height:1}
+  .stats small{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+  @media (max-width:700px){.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html" aria-label="Mumbai Cricket Excellence home">
+      <img src="assets/mce-logo.png" alt="" width="44" height="44">
+      <span><span class="brand-name">Mumbai Cricket</span><span class="brand-sub">Excellence · Admin</span></span>
+    </a>
+    <div class="top-actions">
+      <a class="btn btn-outline btn-sm" href="index.html">Back to site</a>
+      <button class="btn btn-ghost btn-sm" id="logoutBtn" hidden>Sign out</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap" style="padding-top:36px;padding-bottom:72px">
+  <section id="loginView" class="form-card login">
+    <span class="eyebrow">Restricted</span>
+    <h1 style="font-size:32px;margin:10px 0 18px">Admin sign in</h1>
+    <form id="loginForm">
+      <div class="field">
+        <label for="pw">Admin password</label>
+        <input id="pw" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <button class="btn btn-gold" type="submit">Sign in</button>
+      <div class="form-status" id="loginStatus" role="status" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <section id="dashView" hidden>
+    <div class="admin-bar">
+      <div><span class="eyebrow">Trials</span><h1>Booking dashboard</h1></div>
+      <div class="top-actions">
+        <button class="btn btn-outline btn-sm" id="refreshBtn">Refresh</button>
+        <a class="btn btn-outline btn-sm" id="csvLink" href="#">Export CSV</a>
+      </div>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="filters" id="filters"></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Ref</th><th>Created</th><th>Player</th><th>Guardian</th><th>Contact</th><th>Program</th><th>Trial date</th><th>Notes</th><th>Status</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <div class="empty" id="emptyMsg" hidden>No bookings yet. New trial requests will appear here.</div>
+  </section>
+</main>
+<script src="assets/js/admin.js" defer></script>
+</body>
+</html>

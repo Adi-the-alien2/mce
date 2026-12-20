@@ -1,0 +1,198 @@
+{
+  "academy": {
+    "name": "Mumbai Cricket Excellence",
+    "shortName": "MCE",
+    "tagline": "Cricket Academy · Dubai",
+    "venue": "InSportz, Al Quoz",
+    "city": "Dubai",
+    "country": "UAE",
+    "phone": "+971506438727",
+    "phoneDisplay": "050 643 8727",
+    "email": "mumbaicricketexcellence@gmail.com",
+    "instagram": "https://www.instagram.com/mumbaicricketexcellence/",
+    "instagramHandle": "@mumbaicricketexcellence",
+    "mapsUrl": "",
+    "founded": 2024,
+    "players": "70+",
+    "ageGroups": 3,
+    "trialDuration": "1 hr 30 mins",
+    "trialPrice": "Free",
+    "instagramFollowers": "6.1K+"
+  },
+  "programs": [
+    {
+      "id": "u10",
+      "ageGroup": "Under 10",
+      "title": "Junior",
+      "level": "Entry level",
+      "summary": "First steps in the game: movement, coordination and the basics of batting, bowling and fielding.",
+      "description": "An introduction to cricket built around movement and enjoyment. Players learn to hold a bat, bowl with a straight arm and field with soft hands, in sessions designed to keep them active and confident.",
+      "focus": [
+        "Introduction to cricket",
+        "Fundamental movement",
+        "Basic batting",
+        "Basic bowling",
+        "Fielding fundamentals",
+        "Coordination",
+        "Confidence and enjoyment"
+      ],
+      "image": "assets/img/feat-u12.jpg",
+      "imageAlt": "MCE squad of players in academy kit lined up under the floodlights at InSportz",
+      "imagePosition": "center 38%"
+    },
+    {
+      "id": "u12",
+      "ageGroup": "Under 12",
+      "title": "Development",
+      "level": "Building technique",
+      "summary": "Technique under pressure, with specialisation alongside all-round skills.",
+      "description": "Technical development for players ready to build proper habits. Batting fundamentals, bowling technique, fielding and game awareness are coached in detail, with consistency as the measure of progress.",
+      "focus": [
+        "Technical development",
+        "Batting fundamentals",
+        "Bowling technique",
+        "Fielding",
+        "Game awareness",
+        "Consistency",
+        "Skill progression"
+      ],
+      "image": "assets/img/feat-u10.jpg",
+      "imageAlt": "MCE player in academy kit and cap on the outfield at InSportz",
+      "imagePosition": "center 30%"
+    },
+    {
+      "id": "u16",
+      "ageGroup": "Under 16",
+      "title": "Advanced",
+      "level": "Match preparation",
+      "summary": "Match preparation and individual plans for players working towards representative selection.",
+      "description": "Advanced technical work, tactical understanding and performance development, preparing players for competitive cricket with individual plans.",
+      "focus": [
+        "Advanced technical development",
+        "Match preparation",
+        "Tactical understanding",
+        "Performance development",
+        "Competitive cricket preparation"
+      ],
+      "image": "assets/img/feat-u16.jpg",
+      "imageAlt": "MCE player in matchday kit and sunglasses on the ground at InSportz",
+      "imagePosition": "center 26%"
+    }
+  ],
+  "coaches": [
+    {
+      "id": "ashad",
+      "name": "Ashad Khan",
+      "role": "Head Coach",
+      "bio": "Head coach at MCE, leading the academy programme.",
+      "qualifications": "",
+      "experience": "",
+      "specialisation": "",
+      "image": "assets/img/coach-ashad.jpg",
+      "imageAlt": "Ashad Khan, Head Coach at Mumbai Cricket Excellence",
+      "imagePosition": "center 18%",
+      "zoom": 1
+    },
+    {
+      "id": "maaz",
+      "name": "Maaz Khan",
+      "role": "Bowling Coach",
+      "bio": "Bowling coach at MCE, specialising in bowling.",
+      "qualifications": "",
+      "experience": "",
+      "specialisation": "",
+      "image": "assets/img/coach-maaz.jpg",
+      "imageAlt": "Maaz Khan, Bowling Coach at Mumbai Cricket Excellence",
+      "imagePosition": "72% 16%",
+      "zoom": 1.55
+    }
+  ],
+  "gallery": [
+    {
+      "src": "assets/img/gallery-1.jpg",
+      "alt": "MCE squad in academy kit on the outfield under floodlights at InSportz, Al Quoz",
+      "caption": "Matchday squad",
+      "tag": "Squad",
+      "wide": false,
+      "pos": "center 42%"
+    },
+    {
+      "src": "assets/img/gallery-2.jpg",
+      "alt": "MCE batter walking out to the crease",
+      "caption": "To the crease",
+      "tag": "Matchday",
+      "wide": true,
+      "pos": "center 40%"
+    },
+    {
+      "src": "assets/img/gallery-3.jpg",
+      "alt": "MCE player in academy kit and cap",
+      "caption": "Academy kit",
+      "tag": "Academy",
+      "wide": false,
+      "pos": "center 22%"
+    },
+    {
+      "src": "assets/img/gallery-4.jpg",
+      "alt": "MCE player in matchday gear on the ground",
+      "caption": "On the ground",
+      "tag": "Matchday",
+      "wide": true,
+      "pos": "center 26%"
+    },
+    {
+      "src": "assets/img/coach-ashad.jpg",
+      "alt": "Ashad Khan, Head Coach, in the indoor nets at InSportz",
+      "caption": "Coach Ashad Khan",
+      "tag": "Coaching",
+      "wide": false,
+      "pos": "center 20%"
+    },
+    {
+      "src": "assets/img/coach-maaz-net.jpg",
+      "alt": "Maaz Khan, Bowling Coach, in the indoor nets at InSportz",
+      "caption": "Coach Maaz Khan",
+      "tag": "Coaching",
+      "wide": false,
+      "pos": "center 18%"
+    },
+    {
+      "src": "assets/img/hero.jpg",
+      "alt": "MCE batter in academy kit at the crease with the ball coming in",
+      "caption": "Facing up",
+      "tag": "Matchday",
+      "wide": false,
+      "pos": "center 40%"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the trial really free?",
+      "a": "Yes. Every new player starts with a free trial session of 1 hour 30 minutes, in the age group that fits them."
+    },
+    {
+      "q": "Which age groups do you coach?",
+      "a": "Three: Under 10 (Junior), Under 12 (Development) and Under 16 (Advanced). We will confirm the right group for your child after the trial."
+    },
+    {
+      "q": "Where do sessions take place?",
+      "a": "At InSportz, Al Quoz, Dubai."
+    },
+    {
+      "q": "When are the sessions?",
+      "a": "Session times are flexible. Tell us your preferred time when you book and we will confirm a slot by phone."
+    },
+    {
+      "q": "How do I book a trial?",
+      "a": "Fill in the booking form on this site, or call 050 643 8727. We will call you back on the number you give us to confirm the slot."
+    },
+    {
+      "q": "What do I need to bring?",
+      "a": "Come in comfortable sports clothes and trainers. If your child has their own bat, pads or helmet, bring them along; we will confirm what else is needed when we call."
+    }
+  ],
+  "notices": [
+    "Coach qualifications, experience and specialisation are still to be confirmed by the academy.",
+    "Google Maps location is not yet configured."
+  ]
+}

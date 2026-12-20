@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: mce-academy
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 api/mce_api.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: MCE_ADMIN_PASSWORD
+        sync: false
+      - key: MCE_ORIGIN
+        value: "*"
+      - key: MCE_DB
+        value: /var/data/bookings.sqlite
+      - key: MCE_NOTIFY_URL
+        sync: false
+    disk:
+      name: mce-data
+      mountPath: /var/data
+      sizeGB: 1

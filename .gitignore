@@ -1,0 +1,5 @@
+data/bookings.sqlite
+data/bookings.sqlite-*
+*.log
+.DS_Store
+bigslam.html
