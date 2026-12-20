@@ -1,0 +1,12 @@
+name = "mce-api"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mce-bookings"
+database_id = "REPLACE_WITH_D1_ID"
+
+[vars]
+MCE_ORIGIN = "https://adi-the-alien2.github.io,http://127.0.0.1:52997,http://localhost:52997"
