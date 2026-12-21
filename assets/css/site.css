@@ -103,7 +103,7 @@ button{font:inherit;color:inherit}
 .topbar-in{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad);height:var(--head);display:flex;align-items:center;justify-content:space-between;gap:20px}
 .brand{display:flex;align-items:center;gap:12px;flex:none}
 .brand img{width:44px;height:44px;object-fit:contain}
-.brand-name{font-family:var(--display);font-size:18px;letter-spacing:.08em;text-transform:uppercase;line-height:1;display:block}
+.brand-name{font-family:var(--display);font-size:17px;letter-spacing:.06em;text-transform:uppercase;line-height:1;display:block;white-space:nowrap}
 .brand-sub{font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:var(--ink-2);margin-top:4px;display:block}
 .nav{display:flex;align-items:center;gap:28px}
 .nav a{
@@ -139,7 +139,11 @@ button{font:inherit;color:inherit}
   .topbar-in{gap:10px}
   .brand{gap:9px;min-width:0}
   .brand img{width:36px;height:36px}
-  .brand-name{font-size:14px;white-space:nowrap}
+  .brand-name{font-size:12px;letter-spacing:.04em;white-space:nowrap}
+}
+@media (max-width:400px){
+  .brand-name{font-size:11px;letter-spacing:.02em}
+  .brand-sub{letter-spacing:.12em}
   .brand-sub{font-size:8px;letter-spacing:.18em;margin-top:2px}
   .top-actions{gap:8px}
   .top-actions .btn{padding:9px 12px;font-size:10px;letter-spacing:.08em}
